@@ -1,0 +1,94 @@
+[
+  {
+    "model": "IsolationForest (cont=0.22)",
+    "precision": 0.09567198177676538,
+    "recall": 0.0963302752293578,
+    "f1_score": 0.096,
+    "roc_auc": 0.32688498297396124,
+    "pr_auc": 0.16037162175820596,
+    "fnr_missed_attacks": 0.9036697247706422,
+    "true_positives": 42,
+    "false_negatives": 394,
+    "false_positives": 397,
+    "true_negatives": 1136,
+    "confusion_matrix": [
+      [
+        1136,
+        397
+      ],
+      [
+        394,
+        42
+      ]
+    ]
+  },
+  {
+    "model": "One-Class SVM",
+    "precision": 0.04,
+    "recall": 0.0045871559633027525,
+    "f1_score": 0.00823045267489712,
+    "roc_auc": 0.5629095674967235,
+    "pr_auc": 0.3201036622920798,
+    "fnr_missed_attacks": 0.9954128440366973,
+    "true_positives": 2,
+    "false_negatives": 434,
+    "false_positives": 48,
+    "true_negatives": 1485,
+    "confusion_matrix": [
+      [
+        1485,
+        48
+      ],
+      [
+        434,
+        2
+      ]
+    ]
+  },
+  {
+    "model": "K-Means Centroid Distance",
+    "precision": 0.4565826330532213,
+    "recall": 0.3738532110091743,
+    "f1_score": 0.4110970996216898,
+    "roc_auc": 0.6238876221595839,
+    "pr_auc": 0.3008250974998363,
+    "fnr_missed_attacks": 0.6261467889908257,
+    "true_positives": 163,
+    "false_negatives": 273,
+    "false_positives": 194,
+    "true_negatives": 1339,
+    "confusion_matrix": [
+      [
+        1339,
+        194
+      ],
+      [
+        273,
+        163
+      ]
+    ]
+  },
+  {
+    "model": "PCA Reconstruction Error",
+    "precision": 0.10569105691056911,
+    "recall": 0.05963302752293578,
+    "f1_score": 0.07624633431085044,
+    "roc_auc": 0.4926210524425932,
+    "pr_auc": 0.21548147366831896,
+    "fnr_missed_attacks": 0.9403669724770642,
+    "true_positives": 26,
+    "false_negatives": 410,
+    "false_positives": 220,
+    "true_negatives": 1313,
+    "confusion_matrix": [
+      [
+        1313,
+        220
+      ],
+      [
+        410,
+        26
+      ]
+    ]
+  }
+]

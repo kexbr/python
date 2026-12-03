@@ -1,0 +1,13 @@
+address,label,protocol,loss_usd,gas_used,value_eth,is_anomaly
+0xb66cd966670d962c227b3eabe305290244014fde,FlashLoan_Attacker,Euler Finance,197000000,1845230,88000.0,1
+0x560fd938e383cb73687bd8837ba21523ed33950e,Bridge_Exploiter,Nomad Bridge,190000000,421000,65000.0,1
+0x56a4220c644d6a47a1be70c0c538cb31a61361ec,FlashLoan_Arbitrage_Manipulator,bZx Fulcrum,954000,750000,1193.0,1
+0x24354d31bc9d90f62fe5f2454709e32249df8686,FlashLoan_Oracle_Attack,Cream Finance,130000000,2840000,34000.0,1
+0x12d66f87a04a9e220743712ce6d9bb1b5616b8fc,TornadoCash_Router_Mixer,Tornado Cash,0,980000,150000.0,1
+0x8589427373d6d84e98730d7795d8f6f8731fda16,TornadoCash_100ETH_Pool,Tornado Cash,0,1100000,450000.0,1
+0x098b716b8aaf21512996dc57eb0615e2383e2f96,Ronin_Bridge_Hacker,Ronin Network (Lazarus),624000000,3400000,173600.0,1
+0xda9df8235580f719083c0285a7178b5a32b22bc5,Phishing_Drainer_Monkey,Monkey Drainer,16000000,320000,7500.0,1
+0x7a250d5630b4cf539739df2c5dacb4c659f2488d,UniswapV2_Router02,Uniswap,0,150000,12.5,0
+0xdac17f958d2ee523a2206206994597c13d831ec7,USDT_Tether_Token,Tether,0,60000,0.0,0
+0xdef1c0ded9bec7f1a1670819833240f027b25eff,ZeroEx_ExchangeProxy,0x Protocol,0,190000,8.0,0
+0x3f5ce5fbfe3e9af3971dd833d26ba9b5c936f0be,Binance_Hot_Wallet,Binance,0,21000,500.0,0

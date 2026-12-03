@@ -1,0 +1,13 @@
+protocol,label,ground_truth,fraud_probability,flagged_as_anomaly
+Euler Finance,FlashLoan_Attacker,ATTACK/MIXER,0.004629788810290448,False
+Nomad Bridge,Bridge_Exploiter,ATTACK/MIXER,0.004629788810290448,False
+bZx Fulcrum,FlashLoan_Arbitrage_Manipulator,ATTACK/MIXER,0.004629788810290448,False
+Cream Finance,FlashLoan_Oracle_Attack,ATTACK/MIXER,0.004629788810290448,False
+Tornado Cash,TornadoCash_Router_Mixer,ATTACK/MIXER,0.004629788810290448,False
+Tornado Cash,TornadoCash_100ETH_Pool,ATTACK/MIXER,0.004629788810290448,False
+Ronin Network (Lazarus),Ronin_Bridge_Hacker,ATTACK/MIXER,0.004629788810290448,False
+Monkey Drainer,Phishing_Drainer_Monkey,ATTACK/MIXER,0.004629788810290448,False
+Uniswap,UniswapV2_Router02,BENIGN/DEX,0.04332942641899501,False
+Tether,USDT_Tether_Token,BENIGN/DEX,0.04332942641899501,False
+0x Protocol,ZeroEx_ExchangeProxy,BENIGN/DEX,0.04332942641899501,False
+Binance,Binance_Hot_Wallet,BENIGN/DEX,0.04332942641899501,False

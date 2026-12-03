@@ -1,0 +1,54 @@
+feature,importance
+unique_rec_per_tx,409
+Time Diff between first and last (Mins),390
+Total ERC20 tnxs,310
+ERC20 total Ether received,297
+Avg min between received tnx,258
+avg val received,244
+sent_received_tx_ratio,168
+Unique Received From Addresses,167
+total ether balance,159
+degree_asymmetry,159
+ERC20 max val rec,159
+Avg min between sent tnx,117
+ERC20 min val rec,112
+min value received,107
+min val sent,103
+total ether received,102
+tx_velocity_per_min,96
+max value received,90
+Sent tnx,87
+total transactions (including tnx to create contract,86
+Received Tnx,80
+ERC20 total ether sent,80
+unique_sent_per_tx,71
+ERC20 uniq rec addr,61
+ERC20 min val sent,56
+ERC20 uniq rec contract addr,55
+max val sent,52
+ERC20 avg val rec,42
+total Ether sent,31
+Unique Sent To Addresses,31
+ERC20 max val sent,31
+log_total ether balance,27
+avg val sent,22
+ERC20 uniq sent token name,19
+ERC20 avg val sent,14
+log_ERC20 total Ether received,9
+ERC20 total Ether sent contract,5
+ERC20 uniq rec token name,3
+Number of Created Contracts,2
+log_total ether received,2
+contract_creation_rate,1
+log_max val sent,1
+min value sent to contract,0
+max val sent to contract,0
+avg value sent to contract,0
+total ether sent contracts,0
+ERC20 uniq sent addr.1,0
+ERC20 uniq sent addr,0
+turnover_ratio,0
+log_avg val received,0
+log_max value received,0
+log_avg val sent,0
+log_ERC20 total ether sent,0
